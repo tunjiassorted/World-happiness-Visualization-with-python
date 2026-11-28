@@ -26,7 +26,9 @@ Python, pandas, matplotlib (add any other libraries you used)
 3. Open the notebook or run the script and point it at `2019.csv`
 
 ## Key findings
-(Add 2 to 3 findings after you have run your analysis.)
+1. Finland, Demark and Norway are Top 3 most happy countries in the world
+2. There is strong correlation between GDP per capita of a country and happiness of it citizens
+3. Six countries was rated zero, they are all Africa countries  
 
 ## Data credit
 Data from the World Happiness Report by the Sustainable Development
